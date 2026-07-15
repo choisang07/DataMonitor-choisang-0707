@@ -1,0 +1,19 @@
+{
+  "samples": [
+    { "id": "S1", "name": "WaferA", "avgProductionTime": 2.0, "yield": 0.9, "stock": 5 },
+    { "id": "S2", "name": "WaferB", "avgProductionTime": 3.5, "yield": 0.8, "stock": 0 },
+    { "id": "S3", "name": "WaferC", "avgProductionTime": 1.5, "yield": 0.95, "stock": 20 }
+  ],
+  "orders": [
+    { "id": "O1", "sampleId": "S1", "customerName": "홍길동", "quantity": 3, "status": "RESERVED", "createdAt": "2026-07-15 09:00:00" },
+    { "id": "O2", "sampleId": "S2", "customerName": "김철수", "quantity": 10, "status": "PRODUCING", "createdAt": "2026-07-15 08:30:00" },
+    { "id": "O3", "sampleId": "S3", "customerName": "이영희", "quantity": 5, "status": "CONFIRMED", "createdAt": "2026-07-14 15:00:00" },
+    { "id": "O4", "sampleId": "S1", "customerName": "박민수", "quantity": 2, "status": "RELEASE", "createdAt": "2026-07-13 11:00:00" },
+    { "id": "O5", "sampleId": "S2", "customerName": "정다은", "quantity": 4, "status": "REJECTED", "createdAt": "2026-07-13 10:00:00" },
+    { "id": "O6", "sampleId": "S2", "customerName": "최수진", "quantity": 8, "status": "RESERVED", "createdAt": "2026-07-15 09:30:00" }
+  ],
+  "productionQueue": [
+    { "orderId": "O2", "sampleId": "S2", "requiredQuantity": 13, "totalProductionMinutes": 45.5, "startedAt": "2026-07-15 11:00:00" },
+    { "orderId": "O6", "sampleId": "S2", "requiredQuantity": 10, "totalProductionMinutes": 35.0, "startedAt": "" }
+  ]
+}
